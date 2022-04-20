@@ -1,7 +1,7 @@
 # Home Page
 
 # Upload Food Photo
-[wireframe](https://app.diagrams.net/#G1dSfWfAOTrJvV4gg82Yx2kSm49zAl79qY) (still working)
+[wireframe](https://drive.google.com/file/d/1dSfWfAOTrJvV4gg82Yx2kSm49zAl79qY/view?usp=sharing) (still working)
 
 ### field
 ---
