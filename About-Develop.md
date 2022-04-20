@@ -1,5 +1,8 @@
 # develop flow
 
+## node version
+< v.14.18.1
+
 ## .env file
 in developing, need to add `.env.local` and put `REACT_APP_CLIENT_ID` in this file
 
