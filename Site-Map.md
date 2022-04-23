@@ -1,8 +1,6 @@
 # Home Page
 
 # Upload Food Photo
-[wireframe](https://drive.google.com/file/d/1wvpLpjPNXxzfn-2a1slDNRp4l_QEmc4v/view?usp=sharing) (still working)
-
 ### field
 * 上傳照片
   1. 輸入框 (選裝置圖片時顯示)
