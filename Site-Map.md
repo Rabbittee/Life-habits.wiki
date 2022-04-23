@@ -18,3 +18,10 @@
 ---
 
 # Upload Ring Fit Adventure
+
+### field
+* input: 運動項目名稱
+* input: 運動次數
+* button: 新增一列
+* input: 當日運動時間
+* input: 當日消耗熱量
