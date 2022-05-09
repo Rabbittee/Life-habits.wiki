@@ -14,7 +14,7 @@ CLIENT_ID is your imgur client id
 > 2022/05/09 update
 ~3. `git checkout -b branchName`~
 
-3. `git checkout -b <group>/<author>--<branch-name>`
+3. `git checkout -b <branch-type>/<author>--<branch-name>`
 > example: feature/P--add-header-nav
 
 > example: feature/5--add-home-page
@@ -29,4 +29,7 @@ CLIENT_ID is your imgur client id
 2. github-page
 
 ## references
-1. about git branch name: https://blog.alantsai.net/posts/2017/09/git-naming-for-repo-tag-and-branch-best-practice
+- about git branch name:
+  - [git -- repo、branch和tag取名建議和注意事項 - 怎麼取名比較不會有問題
+](https://blog.alantsai.net/posts/2017/09/git-naming-for-repo-tag-and-branch-best-practice)
+  - [Git Branching Naming Convention: Best Practices](https://codingsight.com/git-branching-naming-convention-best-practices/)
