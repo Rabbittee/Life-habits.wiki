@@ -11,9 +11,10 @@ CLIENT_ID is your imgur client id
 ## create the new branch
 1. switch to `dev` branch
 2. pull the new data
-~3. `git checkout -b <group>/<author>--<branch-name>`~
-20220509 update
-3. `git checkout -b branch-name`
+> 2022/05/09 update
+~3. `git checkout -b branchName`~
+
+3. `git checkout -b <group>/<author>--<branch-name>`
 > example: feature/P--add-header-nav
 
 > example: feature/5--add-home-page
@@ -26,3 +27,6 @@ CLIENT_ID is your imgur client id
 ## deploy
 1. vercel
 2. github-page
+
+## references
+1. about git branch name: https://blog.alantsai.net/posts/2017/09/git-naming-for-repo-tag-and-branch-best-practice
