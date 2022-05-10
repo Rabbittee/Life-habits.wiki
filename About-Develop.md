@@ -15,7 +15,7 @@ CLIENT_ID is your imgur client id
 ~3. `git checkout -b branchName`~
 
 3. `git checkout -b <branch-type>/<author>--<branch-name>`
-> example: feature/P--add-header-nav
+> example: feature/p--add-header-nav
 
 > example: feature/5--add-home-page
 
